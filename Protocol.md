@@ -5,7 +5,7 @@ Table for all data types to be used. Everything is big-endian unless otherwise s
 
 |Data Type|Length (Bytes)|Description|
 |---------|--------------|-----------|
-|String   |Indefinite    |A Unicode encoded string.|
+|String   |Indefinite    |A Unicode encoded string with the length prepended to it|
 |Integer  |4 bytes       |A 32-bit integer|
 |Long     |8 bytes       |A 64-bit integer|
 |Float    |4 bytes       |A floating-point number|
