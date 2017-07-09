@@ -42,7 +42,18 @@ This identifies the client with the server. The server should then send a [ready
 |---|
 |A string for the client's username.|
 
+### Message
+**0x02**
+
+
 ## Clientbound Packets
+
+### SC_Query
+**0xFF**
+
+|Server Name|Online Amount|Max Users|
+|---|---|---|
+|String with name of server. Max length of 16 characters|Integer with number of users online|Integer with maximum possible users online|
 
 ### SC_Handshake
 **0x00**
