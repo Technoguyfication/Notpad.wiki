@@ -45,6 +45,11 @@ This identifies the client with the server. The server should then send a [ready
 ### Message
 **0x02**
 
+Represents a simple message from the client to the server
+
+|Message|
+|---|
+|A string with the message content|
 
 ## Clientbound Packets
 
@@ -69,3 +74,31 @@ The server is ready for the client. If `success` is set to true, the `message` w
 |-------|-------|
 |A value indicating whether or not the server is ready. If it is not, the client will need to re-identify|A message explaining what went wrong if the server is not yet ready|
 
+### SC_Message
+**0x02**
+
+Occurs when a message is sent to all clients. This happens both when the server broadcasts a server message and when a client sends a message. When the `server message` field is true, `author` will be blank.
+
+|Server Message|Author|Message Content|
+|---|---|---|
+|Boolean defining whether or not the message is a server broadcast|Author of the message|Content of the message|
+
+### SC_Notification
+**0x03**
+
+A very important message to the client. This should interrupt the client's UI and display as a popup. The content should never be very long. ~300 characters max.
+
+Message information levels:
+
+|Level|Description|
+|---|---|
+|0|None|
+|1|Information|
+|2|Warning|
+|3|Error|
+
+Packet format:
+
+|Message Level|Message Content|
+|---|---|
+|Integer representing the level of the message.|String representing the content of the popup.|
