@@ -10,7 +10,7 @@ Table for all data types to be used. Everything is big-endian unless otherwise s
 |Long     |8 bytes       |A 64-bit integer|
 |Float    |4 bytes       |A floating-point number|
 |Double   |8 bytes       |A double-precision floating point number|
-|Boolean  |1 byte        |A boolean value 0b0000000X|
+|Boolean  |1 byte        |A boolean value encoded as `0b0000000X`|
 |Byte     |1 byte        |A single byte|
 
 All packets are constructed following this format:
