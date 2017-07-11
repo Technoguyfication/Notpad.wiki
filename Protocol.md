@@ -11,6 +11,7 @@ Table for all data types to be used. Everything is big-endian unless otherwise s
 |Float    |4 bytes       |A floating-point number|
 |Double   |8 bytes       |A double-precision floating point number|
 |Boolean  |1 byte        |A boolean value|
+|Byte     |1 byte        |A single byte|
 
 All packets are constructed following this format:
 
