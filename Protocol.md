@@ -16,7 +16,7 @@ All packets are constructed following this format:
 
 | Packet Length          | Packet Type | Packet Payload |
 |---------------------|-------------|-----------------------|
-|A four-byte integer signifying the length, in bytes, of the packet type + packet payload|A single byte signifying the type of packet|A payload which's structure is determined by the packet type|
+|Integer signifying length of the packet type + packet payload|Byte signifying the packet type/ID|Packet payload, the structure varies with the packet type|
 
 
 ## Serverbound Packets
