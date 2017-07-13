@@ -37,7 +37,7 @@ There is no required payload, and any payload given will be ignored.
 ### CS_Identify
 0x01
 
-This identifies the client with the server. The server should then send a [ready](#sc_ready) packet and normal operation will begin. Usernames must be unique.
+This identifies the client with the server. The server should then send a [ready](#sc_ready) packet and normal operation will begin. Usernames must be unique, alphanumeric, and less than 20 characters.
 
 |Username|
 |---|
