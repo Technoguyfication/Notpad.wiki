@@ -43,7 +43,7 @@ This identifies the client with the server. The server should then send a [ready
 |---|
 |A string for the client's username.|
 
-### Message
+### CS_Message
 **0x02**
 
 Represents a simple message from the client to the server
