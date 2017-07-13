@@ -52,6 +52,11 @@ Represents a simple message from the client to the server
 |---|
 |A string with the message content|
 
+### CS_Disconnect
+**0xF0**
+
+Disconnects the client from the server
+
 ## Clientbound Packets
 
 ### SC_Query
@@ -103,3 +108,8 @@ Packet format:
 |Message Level|Message Content|
 |---|---|
 |Integer representing the level of the message.|String representing the content of the popup.|
+
+### SC_Disconnect
+**0xF0**
+
+Disconnects the client from the server
