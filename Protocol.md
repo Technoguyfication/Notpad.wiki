@@ -27,13 +27,6 @@ All packets are constructed following this format:
 
 Queries the server to obtain information about it. The server will return a [query response](#sc_query) with information about it.
 
-### CS_Handshake
-**0x00**
-
-Handshake packets are sent to the server first, indicating that the client would like to establish a connection. After this, the server will send a [S->C Handshake](#sc_handshake) to the client.
-
-There is no required payload, and any payload given will be ignored.
-
 ### CS_Identify
 0x01
 
@@ -69,11 +62,6 @@ Disconnects the client from the server
 |Server Name|Online Amount|Max Users|
 |---|---|---|
 |String with name of server. Max length of 16 characters|Integer with number of users online|Integer with maximum possible users online|
-
-### SC_Handshake
-**0x00**
-
-The server will send this when it is ready to begin accepting a client. After this, the client should send an [identify](#cs_identify) packet.
 
 ### SC_Ready
 **0x01**
