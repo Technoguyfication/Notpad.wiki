@@ -57,6 +57,10 @@ Represents a simple message from the client to the server
 
 Disconnects the client from the server
 
+|Reason|
+|---|
+|String representing the reason the client disconnected|
+
 ## Clientbound Packets
 
 ### SC_Query
@@ -74,11 +78,7 @@ The server will send this when it is ready to begin accepting a client. After th
 ### SC_Ready
 **0x01**
 
-The server is ready for the client. If `success` is set to true, the `message` will be blank. Otherwise, the server is not yet ready.
-
-|Success|Message|
-|-------|-------|
-|A value indicating whether or not the server is ready. If it is not, the client will need to re-identify|A message explaining what went wrong if the server is not yet ready|
+The server is ready for the client to begin sending messages normally.
 
 ### SC_Message
 **0x02**
@@ -111,5 +111,11 @@ Packet format:
 
 ### SC_Disconnect
 **0xF0**
+
+Sent when the server disconnects a client.
+
+|Reason|
+|---|
+|String representing the reason a client was disconnected|
 
 Disconnects the client from the server
